@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "OHQS React — Headless React 18/19 Hooks & Components",
+  "description": "Zero-dependency headless React 18/19 hooks and components (useOhqsForm, useHomeCalculator, OhqsScopeBuilder, InstabidsCalculatorEmbed) wrapping 47 bilingual OHQS v1 forms and 36 pure-math trade calculators. Maintained by InstaBids Labs, Inc.",
+  "folders": ["src", "tests", "demo"],
+  "excludeFolders": ["node_modules", "dist", "_site"],
+  "rules": [
+    "Default credit prop to 'off' on InstabidsCalculatorEmbed; optional credit='on' renders neutral 'Powered by InstaBids' with rel='nofollow noopener noreferrer'.",
+    "All 36 calculators return strictly physical dimensions, engineering sizing, and material quantities — never invent dollar prices or cost estimates.",
+    "Resolve OHQS v1 conditional questions locally in memory and prune hidden answers before exporting JSON.",
+    "Maintain zero runtime dependencies (peerDependencies: react >= 18) and zero cookies or telemetry."
+  ]
+}

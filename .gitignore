@@ -1,0 +1,7 @@
+node_modules/
+dist/
+_site/
+.tmp-esm/
+.tmp-cjs/
+src/forms-data.ts
+*.tgz
