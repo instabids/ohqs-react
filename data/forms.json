@@ -1494,8 +1494,8 @@
           "es": "Marca o antigüedad del tablero"
         },
         "ask": {
-          "en": "Do you know the brand on the panel door label or roughly how old the electrical panel is?",
-          "es": "¿Conoce la marca en la etiqueta del tablero eléctrico o su antigüedad aproximada?"
+          "en": "From home records, an inspection report, or any outside sticker on the closed panel, do you know the panel brand or rough age?",
+          "es": "Según sus documentos de vivienda, un reporte de inspección o alguna etiqueta exterior del tablero cerrado, ¿conoce la marca o antigüedad aproximada?"
         },
         "answer": {
           "type": "choice",
